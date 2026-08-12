@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aki </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/nature.png">
+</head>
+<body>
+
+    <div class="app">
+
+        <div class="bg"></div>
+
+        <form onsubmit="return false;">
+            <header>
+                <img src="img/us.jpg" alt="">
+            </header>
+
+            <div class="inputs">
+                <input type="text" id="username" placeholder="Nickname" required>
+                <input type="password" id="password" placeholder="Password" required>
+
+            </div>
+        </form>
+
+        <footer>
+            <button type="button" onclick="login()">Continue</button>
+            <p>Only For Aki 💜</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function login() {
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+
+            if (username === "Aki" && password === "alwaysinallways") {
+                window.location.href = "flip.html";
+            } else {
+                alert("HINDI IKAW SI AKI KO!");
+            }
+        }
+    </script>
+
+</body>
+</html>
